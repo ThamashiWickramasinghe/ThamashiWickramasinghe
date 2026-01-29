@@ -5,15 +5,15 @@
 
 - 🔭 I’m currently working on **Frontend web and mobile application projects focused on clean UI and user experience**
 
-- 🌱 I’m currently learning **Modern frontend technologies, responsive design and frontend frameworks**
+- 🌱 I’m currently learning **modern frontend development, responsive design and UI/UX best practices**
 
 - 👯 I’m looking to collaborate on **Frontend development projects and open-source UI/UX-focused applications**
 
-- 🤝 I’m looking for help with **Advanced frontend frameworks, performance optimization and best UI practices**
+- 🤝 I’m looking for help with **frontend projects, web applications and open-source UI/UX-focused systems**
 
-- 💬 Ask me about **HTML, CSS, JavaScript, frontend basics and UI development**
+- 💬 Ask me about **HTML, CSS, JavaScript, Flutter, Firebase and basic database-driven web development**
 
-- 📫 How to reach me **thamashiwickramasinghe@gmail.com**
+- 📫 How to reach me **thamashikaveena90@gmail.com**
 
 
 </p>
