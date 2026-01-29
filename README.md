@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Thamashi Kaveena Wickramasinghe</h1>
-<h3 align="center">Undergraduate Software Engineering Student | Aspiring Frontend Developer</h3>
+<h3 align="center">Undergraduate Software Engineering Student </h3>
 
 ---
 
